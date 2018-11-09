@@ -29,6 +29,9 @@
 * Products of the second-step PCR reactions were subjected to electrophoresis on the 1.5% agarose gel; the DNAs (the 310-bp band) were extracted and sequenced at the HiSeq2500 instrument (Illumina) by using the 50-bp single-end sequencing protocol. The first 19 nucleotides from each sequencing read are the gRNA sequence recovered from the library.     ###Hiseq2500  测SE50即可。
 * The frequency of each gRNA was obtained by dividing the gRNA read number by the total sample read number; the fold of enrichment was calculated by comparing the frequency of each gRNA in the experiment sample with that in the control sample. 
 * ###fold change 计算方法。
+* The top 50 gRNA hits from the caspase-11 screen were examined and 18 genes that are conserved in human and mouse were identified for siRNA knockdown validation in HeLa cells. HeLa cells expressed caspase-4 but not caspase-5 (Extended Data Fig. 1b) and respond robustly to cytosolic LPS9,10. 
+
+* For each gene, a mixture of two independent siRNAs was used and the knockdown efficiency of 12 of those having mRNA expression in HeLa cells was confirmed. Importantly, only siRNAs targeting human GSDMD, besides the control CASP4-targeting siRNA, could efficiently block cytosolic LPS-induced pyroptosis (Extended Data Fig. 1c). When assayed individually, the two GSDMD-targeting siRNAs both showed potent inhibition of HeLa cell pyroptosis (Extended Data Fig. 1d).
 
 
 
